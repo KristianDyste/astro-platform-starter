@@ -1,9 +1,36 @@
 ---
-
+const year = new Date().getFullYear();
 ---
 
-<footer class="pt-16 pb-12 sm:pt-24 sm:pb-16">
-    <p class="text-sm">
-        <a href="https://docs.netlify.com/frameworks/astro/" class="decoration-dashed text-primary underline-offset-8"> Astro on Netlify </a>
-    </p>
+<footer class="bg-dark text-white">
+    <div class="container py-16 sm:py-20">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-12">
+            <div class="lg:col-span-2">
+                <a href="/" class="logo-link text-2xl font-bold tracking-tight">Dyste Media</a>
+                <p class="mt-4 text-gray-400 max-w-md leading-relaxed">
+                    Vi utvikler moderne og profesjonelle nettsider for bedrifter og privatpersoner. La oss hjelpe deg med din digitale tilstedeværelse.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-4">Sider</h4>
+                <ul class="space-y-2.5 text-gray-400">
+                    <li><a href="#tjenester" class="nav-link hover:text-white transition-colors">Tjenester</a></li>
+                    <li><a href="#priser" class="nav-link hover:text-white transition-colors">Priser</a></li>
+                    <li><a href="#portefolje" class="nav-link hover:text-white transition-colors">Portefølje</a></li>
+                    <li><a href="#kontakt" class="nav-link hover:text-white transition-colors">Kontakt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-4">Kontakt</h4>
+                <ul class="space-y-2.5 text-gray-400">
+                    <li>
+                        <a href="mailto:hei@dystemedia.no" class="nav-link hover:text-white transition-colors">hei@dystemedia.no</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="mt-12 pt-8 border-t border-gray-800 text-gray-500 text-sm">
+            <p>&copy; {year} Dyste Media. Alle rettigheter reservert.</p>
+        </div>
+    </div>
 </footer>

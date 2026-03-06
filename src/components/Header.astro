@@ -1,30 +1,66 @@
 ---
-import Logo from '../components/Logo.astro';
-
 const navItems = [
-    { linkText: 'Home', href: '/' },
-    { linkText: 'Revalidation', href: '/revalidation' },
-    { linkText: 'Image CDN', href: '/image-cdn' },
-    { linkText: 'Edge Function', href: '/edge' },
-    { linkText: 'Blobs', href: '/blobs' }
+    { linkText: 'Tjenester', href: '#tjenester' },
+    { linkText: 'Priser', href: '#priser' },
+    { linkText: 'Portefølje', href: '#portefolje' },
+    { linkText: 'Kontakt', href: '#kontakt' }
 ];
 ---
 
-<nav class="flex flex-wrap items-center gap-4 pt-6 pb-16 sm:pt-12 sm:pb-24">
-    <a href="/">
-        <Logo />
-    </a>
-    {
-        !!navItems?.length && (
-            <ul class="flex flex-wrap gap-x-4 gap-y-1">
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100" id="header">
+    <div class="container flex items-center justify-between h-16 sm:h-20">
+        <a href="/" class="logo-link text-xl font-bold text-primary tracking-tight">
+            Dyste Media
+        </a>
+        <nav class="hidden sm:block">
+            <ul class="flex items-center gap-1">
                 {navItems.map((item) => (
                     <li>
-                        <a href={item.href} class="inline-block px-1.5 py-1 sm:px-3 sm:py-2">
+                        <a href={item.href} class="nav-link inline-block px-4 py-2 text-sm font-medium text-text-muted rounded-lg transition-colors hover:text-primary hover:bg-surface-alt">
                             {item.linkText}
                         </a>
                     </li>
                 ))}
+                <li class="ml-2">
+                    <a href="#kontakt" class="btn text-sm" style="--btn-py: 0.5rem; --btn-px: 1.25rem;">
+                        Kom i gang
+                    </a>
+                </li>
             </ul>
-        )
+        </nav>
+        <button class="sm:hidden p-2 text-text-muted" id="mobile-menu-toggle" aria-label="Meny">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+    </div>
+    <div class="sm:hidden hidden bg-white border-t border-gray-100 px-6 pb-4" id="mobile-menu">
+        <ul class="flex flex-col gap-1 pt-2">
+            {navItems.map((item) => (
+                <li>
+                    <a href={item.href} class="nav-link block px-4 py-2.5 text-sm font-medium text-text-muted rounded-lg transition-colors hover:text-primary hover:bg-surface-alt">
+                        {item.linkText}
+                    </a>
+                </li>
+            ))}
+            <li class="mt-2">
+                <a href="#kontakt" class="btn w-full text-sm" style="--btn-py: 0.625rem;">
+                    Kom i gang
+                </a>
+            </li>
+        </ul>
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById('mobile-menu-toggle');
+    const menu = document.getElementById('mobile-menu');
+    if (toggle && menu) {
+        toggle.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
     }
-</nav>
+</script>
