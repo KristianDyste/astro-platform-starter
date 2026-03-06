@@ -1,19 +1,287 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="Dyste Media | Webutvikling og drift av nettsider">
+    <!-- Hero Section -->
+    <section class="relative bg-dark text-white overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-primary-dark/30 via-dark to-dark"></div>
+        <div class="relative container pt-32 pb-20 sm:pt-44 sm:pb-32">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary-light text-sm font-medium">
+                    <span class="w-2 h-2 bg-accent rounded-full animate-pulse"></span>
+                    Tilgjengelig for nye prosjekter
+                </div>
+                <h1 class="text-white mb-6 leading-tight">
+                    Vi bygger nettsider<br />som skaper resultater
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-300 mb-10 max-w-2xl leading-relaxed">
+                    Dyste Media utvikler moderne og profesjonelle nettsider for bedrifter og privatpersoner. Fra design til drift &mdash; vi tar oss av alt.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#kontakt" class="btn btn-lg">
+                        Kontakt oss
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#tjenester" class="btn btn-lg btn-outline border-gray-600 text-white hover:bg-white/10 hover:text-white">
+                        Se tjenester
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white to-transparent"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="tjenester">
+        <div class="container">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <p class="text-primary font-semibold mb-3 text-sm uppercase tracking-wider">Tjenester</p>
+                <h2 class="mb-4">Alt du trenger for en vellykket nettside</h2>
+                <p class="text-text-muted text-lg">Vi tilbyr komplette løsninger for din digitale tilstedeværelse, fra første skisse til ferdig produkt og videre drift.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Service 1 -->
+                <div class="card group">
+                    <div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    </div>
+                    <h3 class="mb-3">Webutvikling</h3>
+                    <p class="text-text-muted leading-relaxed">Vi bygger raske, moderne nettsider med de nyeste teknologiene. Responsivt design som ser bra ut på alle enheter.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="card group">
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 text-accent flex items-center justify-center mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+                    </div>
+                    <h3 class="mb-3">Webdesign</h3>
+                    <p class="text-text-muted leading-relaxed">Skreddersydd design som reflekterer din merkevare. Vi lager visuelt tiltalende nettsider som engasjerer besøkende.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="card group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path><line x1="4" y1="22" x2="4" y2="15"></line></svg>
+                    </div>
+                    <h3 class="mb-3">SEO-optimalisering</h3>
+                    <p class="text-text-muted leading-relaxed">Vi optimaliserer nettsiden din for søkemotorer slik at kundene dine finner deg. Bedre synlighet gir flere besøkende.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="card group">
+                    <div class="w-12 h-12 rounded-xl bg-violet-500/10 text-violet-600 flex items-center justify-center mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                    </div>
+                    <h3 class="mb-3">Innholdsstyring (CMS)</h3>
+                    <p class="text-text-muted leading-relaxed">Brukervennlig innholdsstyring som lar deg enkelt oppdatere tekst, bilder og innhold på nettsiden din uten teknisk kompetanse.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="card group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    </div>
+                    <h3 class="mb-3">Drift og vedlikehold</h3>
+                    <p class="text-text-muted leading-relaxed">Vi tar ansvar for hosting, sikkerhet, oppdateringer og overvåking. Du kan fokusere på det du gjør best, mens vi sikrer at nettsiden alltid er oppe.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="card group">
+                    <div class="w-12 h-12 rounded-xl bg-rose-500/10 text-rose-600 flex items-center justify-center mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                    </div>
+                    <h3 class="mb-3">Ytelsesoptimalisering</h3>
+                    <p class="text-text-muted leading-relaxed">Raske nettsider gir bedre brukeropplevelse og høyere rangering i Google. Vi optimaliserer hastighet og ytelse.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-alt" id="priser">
+        <div class="container">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <p class="text-primary font-semibold mb-3 text-sm uppercase tracking-wider">Priser</p>
+                <h2 class="mb-4">Rettferdige og transparente priser</h2>
+                <p class="text-text-muted text-lg">Velg pakken som passer dine behov. Alle priser er ekskl. mva. Kontakt oss for en uforpliktende samtale og tilpasset tilbud.</p>
+            </div>
+            <div class="max-w-md mx-auto">
+                <!-- Plan 1 -->
+                <div class="card flex flex-col">
+                    <div>
+                        <h3 class="mb-2">Enkel nettside</h3>
+                        <p class="text-text-muted text-sm mb-6">Perfekt for deg som trenger en profesjonell tilstedeværelse på nett.</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-text">14 990 kr</span>
+                            <span class="text-text-muted text-sm ml-1">fra</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 mb-8 grow">
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Inntil 5 sider
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Responsivt design (mobilvennlig)
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Kontaktskjema
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Grunnleggende SEO
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            SSL-sertifikat inkludert
+                        </li>
+                    </ul>
+                    <a href="#kontakt" class="btn btn-outline w-full">Kontakt oss</a>
+                </div>
+            </div>
+            <!-- Hosting addon -->
+            <div class="max-w-md mx-auto mt-8">
+                <div class="card bg-dark text-white border-dark-light">
+                    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
+                        <div>
+                            <div class="flex items-center gap-3 mb-2">
+                                <svg class="w-6 h-6 text-accent" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                                <h3 class="text-white">Drift og vedlikehold</h3>
+                            </div>
+                            <p class="text-gray-400 max-w-xl">Hosting, sikkerhet, oppdateringer, overvåking og teknisk support. Vi sørger for at nettsiden din alltid er rask, sikker og tilgjengelig.</p>
+                        </div>
+                        <div class="shrink-0 text-right">
+                            <span class="text-3xl font-bold">990 kr</span>
+                            <span class="text-gray-400">/mnd</span>
+                            <p class="text-gray-500 text-sm mt-1">fra, ekskl. mva.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section" id="portefolje">
+        <div class="container">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <p class="text-primary font-semibold mb-3 text-sm uppercase tracking-wider">Portefølje</p>
+                <h2 class="mb-4">Nettsider vi har utviklet</h2>
+                <p class="text-text-muted text-lg">Se eksempler på arbeidet vårt. Vi er stolte av løsningene vi leverer til våre kunder.</p>
+            </div>
+            <div class="max-w-3xl mx-auto">
+                <a href="https://totengront.no/" target="_blank" rel="noopener noreferrer" class="nav-link group block">
+                    <div class="card overflow-hidden">
+                        <div class="aspect-[16/9] bg-gradient-to-br from-emerald-50 to-emerald-100 rounded-xl mb-6 flex items-center justify-center overflow-hidden">
+                            <div class="text-center px-8">
+                                <div class="w-16 h-16 rounded-2xl bg-emerald-500/20 text-emerald-600 flex items-center justify-center mx-auto mb-4">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                                </div>
+                                <p class="text-2xl font-bold text-emerald-800 mb-1">Toten Grønt</p>
+                                <p class="text-emerald-600 text-sm">totengront.no</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <h3 class="mb-2 group-hover:text-primary transition-colors">Toten Grønt</h3>
+                                <p class="text-text-muted leading-relaxed">Moderne nettside utviklet for Toten Grønt. En profesjonell og brukervennlig løsning som representerer bedriftens tjenester og verdier på en god måte.</p>
+                            </div>
+                            <div class="shrink-0 w-10 h-10 rounded-full bg-surface-alt flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+                                <svg class="w-5 h-5 text-text-muted group-hover:text-primary transition-colors" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="badge bg-surface-alt text-text-muted">Webutvikling</span>
+                            <span class="badge bg-surface-alt text-text-muted">Design</span>
+                            <span class="badge bg-surface-alt text-text-muted">Responsivt</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <p class="text-primary font-semibold mb-3 text-sm uppercase tracking-wider">Hvorfor oss</p>
+                <h2 class="mb-4">Derfor velger kunder Dyste Media</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-14 h-14 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    </div>
+                    <h3 class="text-lg mb-2">Kvalitet</h3>
+                    <p class="text-text-muted text-sm">Vi leverer alltid høy kvalitet og følger beste praksis for moderne webutvikling.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-14 h-14 rounded-2xl bg-accent/10 text-accent flex items-center justify-center mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <h3 class="text-lg mb-2">Punktlighet</h3>
+                    <p class="text-text-muted text-sm">Vi holder det vi lover og leverer prosjekter innen avtalt tid.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <h3 class="text-lg mb-2">Personlig service</h3>
+                    <p class="text-text-muted text-sm">Du får en dedikert kontaktperson og tett dialog gjennom hele prosjektet.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-14 h-14 rounded-2xl bg-violet-500/10 text-violet-600 flex items-center justify-center mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3 class="text-lg mb-2">Sikkerhet</h3>
+                    <p class="text-text-muted text-sm">Alle nettsider leveres med SSL-sertifikat og følger beste praksis for sikkerhet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-dark" id="kontakt">
+        <div class="container">
+            <div class="max-w-2xl mx-auto text-center">
+                <p class="text-accent font-semibold mb-3 text-sm uppercase tracking-wider">Kontakt</p>
+                <h2 class="text-white mb-4">Klar for å komme i gang?</h2>
+                <p class="text-gray-400 text-lg mb-10">Ta kontakt for en uforpliktende samtale om ditt prosjekt. Vi hjelper deg gjerne med å finne den beste løsningen for dine behov.</p>
+                <div class="card bg-dark-light border-gray-800 text-left">
+                    <form name="kontakt" method="POST" data-netlify="true" class="space-y-5">
+                        <input type="hidden" name="form-name" value="kontakt" />
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="navn" class="block text-sm font-medium text-gray-300 mb-1.5">Navn</label>
+                                <input type="text" id="navn" name="navn" required class="w-full px-4 py-3 bg-dark border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition" placeholder="Ditt navn" />
+                            </div>
+                            <div>
+                                <label for="epost" class="block text-sm font-medium text-gray-300 mb-1.5">E-post</label>
+                                <input type="email" id="epost" name="epost" required class="w-full px-4 py-3 bg-dark border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition" placeholder="din@epost.no" />
+                            </div>
+                        </div>
+                        <div>
+                            <label for="tjeneste" class="block text-sm font-medium text-gray-300 mb-1.5">Hva er du interessert i?</label>
+                            <select id="tjeneste" name="tjeneste" class="w-full px-4 py-3 bg-dark border border-gray-700 rounded-lg text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition">
+                                <option value="">Velg tjeneste</option>
+                                <option value="enkel">Enkel nettside (fra 14 990 kr)</option>
+                                <option value="drift">Drift og vedlikehold</option>
+                                <option value="annet">Annet</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="melding" class="block text-sm font-medium text-gray-300 mb-1.5">Melding</label>
+                            <textarea id="melding" name="melding" rows="4" class="w-full px-4 py-3 bg-dark border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition resize-y" placeholder="Fortell oss om ditt prosjekt..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-lg w-full sm:w-auto">
+                            Send henvendelse
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+                <p class="text-gray-500 text-sm mt-6">
+                    Eller send oss en e-post direkte på <a href="mailto:hei@dystemedia.no" class="text-accent hover:text-accent/80">hei@dystemedia.no</a>
+                </p>
+            </div>
+        </div>
+    </section>
 </Layout>
